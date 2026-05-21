@@ -1,0 +1,19 @@
+{
+  "name": "zzqw-discord-code-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for generating ZZQW daily access codes.",
+  "type": "module",
+  "main": "src/bot.js",
+  "scripts": {
+    "deploy": "node src/deploy-commands.js",
+    "start": "node src/bot.js",
+    "check": "node --check src/bot.js && node --check src/deploy-commands.js && node --check src/zzqw.js"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^16.5.0"
+  }
+}
